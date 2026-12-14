@@ -35,21 +35,37 @@ A Java EE 7 (MVC) web application for an animal adoption center.
 animaladoptioncenter/
 ├── pom.xml
 ├── src/
-│ ├── main/
-│ │ ├── java/com/aams/
-│ │ │ ├── model/ (entities + enums)
-│ │ │ ├── dao/ (data access)
-│ │ │ ├── service/ (business logic)
-│ │ │ ├── controller/ (servlets)
-│ │ │ ├── filter/ (AuthFilter, EncodingFilter)
-│ │ │ └── util/ (PasswordUtil, FileUploadUtil)
-│ │ └── webapp/
-│ │ ├── WEB-INF/
-│ │ │ ├── web.xml
-│ │ │ ├── glassfish-web.xml
-│ │ │ └── views/ (JSP pages)
-│ │ └── css/theme.css
-│ └── test/
+│ └── main/
+│ ├── java/
+│ │ └── com/
+│ │ └── aams/
+│ │ ├── controller/
+│ │ │ ├── admin/
+│ │ │ ├── customer/
+│ │ │ └── publicview/
+│ │ ├── dao/
+│ │ │ └── util/
+│ │ ├── filter/
+│ │ ├── model/
+│ │ │ └── enums/
+│ │ ├── service/
+│ │ └── util/
+│ └── webapp/
+│ ├── WEB-INF/
+│ │ ├── glassfish-web.xml
+│ │ ├── web.xml
+│ │ └── views/
+│ │ ├── admin/
+│ │ ├── customer/
+│ │ ├── error/
+│ │ ├── layout/
+│ │ └── public/
+│ ├── css/
+│ │ └── theme.css
+│ ├── images/
+│ ├── js/
+│ ├── uploads/
+│ └── index.jsp
 └── .gitignore
 
 
