@@ -32,41 +32,43 @@ A Java EE 7 (MVC) web application for an animal adoption center.
 
 ## Project Structure
 
+```text
 animaladoptioncenter/
-├── pom.xml
-├── src/
-│ └── main/
-│ ├── java/
-│ │ └── com/
-│ │ └── aams/
-│ │ ├── controller/
-│ │ │ ├── admin/
-│ │ │ ├── customer/
-│ │ │ └── publicview/
-│ │ ├── dao/
-│ │ │ └── util/
-│ │ ├── filter/
-│ │ ├── model/
-│ │ │ └── enums/
-│ │ ├── service/
-│ │ └── util/
-│ └── webapp/
-│ ├── WEB-INF/
-│ │ ├── glassfish-web.xml
-│ │ ├── web.xml
-│ │ └── views/
-│ │ ├── admin/
-│ │ ├── customer/
-│ │ ├── error/
-│ │ ├── layout/
-│ │ └── public/
-│ ├── css/
-│ │ └── theme.css
-│ ├── images/
-│ ├── js/
-│ ├── uploads/
-│ └── index.jsp
-└── .gitignore
++-- pom.xml
++-- src/
+|   +-- main/
+|   |   +-- java/
+|   |   |   +-- com/
+|   |   |   |   +-- aams/
+|   |   |   |   |   +-- controller/
+|   |   |   |   |   |   +-- admin/
+|   |   |   |   |   |   +-- customer/
+|   |   |   |   |   |   +-- publicview/
+|   |   |   |   |   +-- dao/
+|   |   |   |   |   |   +-- util/
+|   |   |   |   |   +-- filter/
+|   |   |   |   |   +-- model/
+|   |   |   |   |   |   +-- enums/
+|   |   |   |   |   +-- service/
+|   |   |   |   |   +-- util/
+|   |   +-- webapp/
+|   |       +-- WEB-INF/
+|   |       |   +-- glassfish-web.xml
+|   |       |   +-- web.xml
+|   |       |   +-- views/
+|   |       |       +-- admin/
+|   |       |       +-- customer/
+|   |       |       +-- error/
+|   |       |       +-- layout/
+|   |       |       +-- public/
+|   |       +-- css/
+|   |       |   +-- theme.css
+|   |       +-- images/
+|   |       +-- js/
+|   |       +-- uploads/
+|   |       +-- index.jsp
++-- .gitignore
+```
 
 
 ## Setup Guide
