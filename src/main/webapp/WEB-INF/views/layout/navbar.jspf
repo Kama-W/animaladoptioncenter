@@ -1,0 +1,29 @@
+<nav class="navbar">
+    <a href="${pageContext.request.contextPath}/home" class="brand">Animal Adoption Center</a>
+    <a href="${pageContext.request.contextPath}/animals">Animals</a>
+    <a href="${pageContext.request.contextPath}/donations">Donate</a>
+
+    <c:if test="${not empty sessionScope.currentUser && sessionScope.currentUser.role == 'CUSTOMER'}">
+        <a href="${pageContext.request.contextPath}/customer/rehome">Rehome</a>
+    </c:if>
+
+    <span class="spacer"></span>
+    <c:choose>
+        <c:when test="${not empty sessionScope.currentUser}">
+            <span class="muted">
+                Hi, <c:out value="${sessionScope.currentUser.username}"/>
+            </span>
+            <c:if test="${sessionScope.currentUser.role == 'ADMIN'}">
+                <a href="${pageContext.request.contextPath}/admin/dashboard">Admin</a>
+            </c:if>
+            <c:if test="${sessionScope.currentUser.role == 'CUSTOMER'}">
+                <a href="${pageContext.request.contextPath}/customer/dashboard">Dashboard</a>
+            </c:if>
+            <a href="${pageContext.request.contextPath}/logout">Logout</a>
+        </c:when>
+        <c:otherwise>
+            <a href="${pageContext.request.contextPath}/login">Login</a>
+            <a href="${pageContext.request.contextPath}/register">Register</a>
+        </c:otherwise>
+    </c:choose>
+</nav>

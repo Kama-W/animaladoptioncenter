@@ -1,0 +1,11 @@
+# Maven build output
+/target/
+
+# NetBeans private workspace
+/nbproject/private/
+
+# IDE / OS files
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
